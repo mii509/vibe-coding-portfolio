@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KO MIJEONG — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#home" class="header__logo">KO MIJEONG</a>
+
+      <button class="header__menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="header__nav" id="nav">
+        <a href="#about" class="header__link">About Me</a>
+        <a href="#projects" class="header__link">Projects</a>
+        <a href="#services" class="header__link">Services</a>
+        <a href="#contact" class="header__link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__content">
+        <h1 class="hero__title">HELLO, I'M MIJEONG</h1>
+        <p class="hero__subtitle">
+          Driving Business Transformation through Tailored CRM &amp; IT Solutions
+        </p>
+        <div class="hero__buttons">
+          <a href="#about" class="btn btn--primary">ABOUT ME</a>
+          <a href="#projects" class="btn btn--glass">PROJECTS</a>
+          <a href="#services" class="btn btn--glass">SERVICES</a>
+          <a href="#contact" class="btn btn--glass">CONTACT</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about__card">
+        <span class="about__label">01/ ABOUT ME</span>
+        <div class="about__body">
+          <div class="about__image-wrap">
+            <img
+              src="images/portrait.png"
+              alt="KO MIJEONG portrait"
+              class="about__image"
+            >
+          </div>
+          <div class="about__text">
+            <hr class="about__divider">
+            <ul class="about__list">
+              <li>IT consultant & CRM specialist with 10 years of experience.</li>
+              <li>Participated in 7 enterprise system projects.</li>
+              <li>Adept at bridging the gap between business requirements and technical execution.</li>
+              <li>Salesforce Cloud & CRM strategy expert.</li>
+              <li>Business process & system integration insider.</li>
+              <li>Certified Salesforce Administrator / Developer.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="projects__hero">
+        <blockquote class="projects__quote">
+          <span class="projects__quote-mark" aria-hidden="true">&ldquo;</span>
+          <p>
+            Great solutions are born from a deep understanding of both business and
+            technology. I deliver Salesforce & IT projects thatbridge innovation with real-world impact.
+          </p>
+          <span class="projects__quote-mark projects__quote-mark--end" aria-hidden="true">&rdquo;</span>
+        </blockquote>
+      </div>
+
+      <div class="projects__cards">
+        <article class="project-card">
+          <span class="project-card__label">PROJECT</span>
+          <div class="project-card__icon" aria-hidden="true">
+            <!-- Cloud CRM: Salesforce Core Implementation -->
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 32h22a7.5 7.5 0 0 0 1.6-14.8A9.5 9.5 0 0 0 16.2 14 6.5 6.5 0 0 0 12 32"/>
+              <circle cx="24" cy="24" r="3.5"/>
+              <path d="M19 30.5c0-2.76 2.24-5 5-5s5 2.24 5 5"/>
+            </svg>
+          </div>
+          <h3 class="project-card__title">Salesforce Core Implementation</h3>
+        </article>
+
+        <article class="project-card">
+          <span class="project-card__label">PROJECT</span>
+          <div class="project-card__icon" aria-hidden="true">
+            <!-- API link between systems: System & API Integration -->
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="15" width="12" height="18" rx="2"/>
+              <rect x="31" y="15" width="12" height="18" rx="2"/>
+              <path d="M8 21h3M8 24h4M8 27h3"/>
+              <path d="M37 21h-3M36 24h-4M37 27h-3"/>
+              <path d="M17 24h5"/>
+              <path d="M21.5 21.5 24 24l-2.5 2.5"/>
+              <path d="M31 24h-5"/>
+              <path d="M26.5 21.5 24 24l2.5 2.5"/>
+            </svg>
+          </div>
+          <h3 class="project-card__title">System &amp; API Integration</h3>
+        </article>
+
+        <article class="project-card">
+          <span class="project-card__label">PROJECT</span>
+          <div class="project-card__icon" aria-hidden="true">
+            <!-- Flowchart: Workflow & Process Automation -->
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="16" y="6" width="16" height="9" rx="2"/>
+              <path d="M24 15v5"/>
+              <path d="M24 20 15 20v5"/>
+              <path d="M24 20 33 20v5"/>
+              <rect x="8" y="25" width="14" height="9" rx="2"/>
+              <rect x="26" y="25" width="14" height="9" rx="2"/>
+              <path d="M15 34v3M33 34v3"/>
+              <path d="M15 37h18"/>
+              <rect x="16" y="37" width="16" height="5" rx="1.5"/>
+            </svg>
+          </div>
+          <h3 class="project-card__title">Workflow &amp; Process Automation</h3>
+        </article>
+      </div>
+
+      <div class="projects__tools">
+        <h2 class="projects__tools-title">TOOLS</h2>
+        <div class="projects__tools-grid">
+          <div class="tools-col">
+            <h3 class="tools-col__heading">Advanced</h3>
+            <ul class="tools-col__list">
+              <li>Salesforce CRM</li>
+              <li>Sales Cloud</li>
+              <li>Service Cloud</li>
+              <li>Apex &amp; Lightning</li>
+            </ul>
+          </div>
+          <div class="tools-col">
+            <h3 class="tools-col__heading">Proficient</h3>
+            <ul class="tools-col__list">
+              <li>API Integration</li>
+              <li>Data Migration</li>
+              <li>Workflow Design</li>
+              <li>Report &amp; Dashboard</li>
+            </ul>
+          </div>
+          <div class="tools-col">
+            <h3 class="tools-col__heading">Familiar</h3>
+            <ul class="tools-col__list">
+              <li>JavaScript</li>
+              <li>SQL</li>
+              <li>Agile / Scrum</li>
+              <li>Jira &amp; Confluence</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="placeholder-section" id="services">
+      <h2>Services</h2>
+      <p>Coming soon.</p>
+    </section>
+
+    <section class="placeholder-section" id="contact">
+      <h2>Contact</h2>
+      <p>Coming soon.</p>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
